@@ -1,0 +1,26 @@
+{
+  "name": "bitch-ass-nga",
+  "version": "1.0.0",
+  "description": "bitch ass NGA is the viral memecoin on the Solana blockchain.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/bitch-ass-nga.git"
+  },
+  "keywords": [
+    "solana",
+    "memecoin",
+    "cryptocurrency",
+    "$BITCHNGA"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^4.9.4"
+  }
+}
